@@ -1,0 +1,6 @@
+discord_auto_config.json
+logfile.txt
+__pycache__/
+build/
+dist/
+*.spec
